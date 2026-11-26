@@ -5,6 +5,8 @@
 
 # --- Google AdMob (our own publisher account) ---
 google.com, pub-6937926463544451, DIRECT, f08c47fec0942fa0
+# Linetune ads run in the BumBum AdMob account (added 2026-11-26).
+google.com, pub-8444865753152507, DIRECT, f08c47fec0942fa0
 
 # --- Unity Ads ---
 # Added 2026-09-04 when Unity was wired in as an AdMob bidding
